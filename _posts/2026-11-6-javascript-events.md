@@ -43,7 +43,7 @@
 
 ### Key pressed: a
 
- ### Key released: a
+### Key released: a
 
 #### The reason the messages appear in this order is because pressing the key triggers keydown first. Releasing it triggers keyup afterward. Its a small detail, but understanding the difference matters when you're creating something that needs to respond to keyboard actions.
 
