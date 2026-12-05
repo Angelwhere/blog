@@ -55,7 +55,7 @@
 #### For example, imagine a heading that changes color whenever you hover over it.
 
 
-![mouse](/blog/images/keyboard.jpeg "Mouseover/out")
+![mouse](/blog/images/mouse.jpeg "Mouseover/out")
 
 ### First, we locate the heading using its ID. The mouseover event changes the text color to blue when the mouse moves over it. Then, when the mouse leaves, mouseout changes the color back to black.
 
